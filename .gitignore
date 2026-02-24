@@ -1,0 +1,9 @@
+.DS_Store
+*.log
+*.tar.gz
+*.backup
+.env.local
+.env.*.local
+data/
+.idea/
+.vscode/
